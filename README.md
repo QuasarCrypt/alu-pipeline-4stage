@@ -59,3 +59,7 @@ Two throwaway mutations also failed as expected: advancing **out_valid** by one 
 Add buffering or ready/valid flow control if a consumer cannot take each output immediately. Synthesize for a chosen device and measure timing before claiming a clock speed. Compare with a single-stage implementation at the same constraints to see whether these particular register boundaries help.
 
 See the [block-by-block walkthrough](docs/walkthrough.md) for details.
+
+## License
+
+The original RTL, testbench, and documentation in this repository are licensed under the [Apache License 2.0](LICENSE).
